@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support für GME</title>
+<meta name="description" content="Lösungen für häufige Probleme, Systemtest und Kontakt.">
+<link rel="stylesheet" href="web.css">
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="index.html">GME</a>
+  <nav aria-label="Seiten"><a href="index.html">Info</a><a href="download.html">Download</a><a href="hilfe.html">Hilfe</a><a href="support.html" aria-current="page">Support</a></nav>
+</div></header>
+<main>
+<div class="head"><div class="wrap"><h1>Support</h1><p>Häufige Probleme, ein Systemtest und der Weg zu uns.</p></div></div>
+<section class="part"><div class="wrap">
+  <h2>Häufige Probleme</h2>
+  <details><summary>GME meldet, dass Node.js fehlt</summary><p>Installiere es von <a href="https://nodejs.org/de">nodejs.org</a> und starte den Rechner danach neu.</p></details>
+  <details><summary>Der Port 5178 ist belegt</summary><p>Ein anderes Programm benutzt ihn. Schließe es und starte GME neu.</p></details>
+  <details><summary>Das Spiel ruckelt</summary><p>Drücke <kbd>Esc</kbd> und wähle eine niedrigere Grafikstufe. Prüfe mit dem Systemtest, ob der Browser wirklich deine Grafikkarte benutzt.</p></details>
+  <details><summary>Die Seite bleibt schwarz oder meldet fehlendes WebGL 2</summary><p>Schalte in den Browser-Einstellungen die Hardwarebeschleunigung ein und aktualisiere den Grafiktreiber.</p></details>
+  <details><summary>Das Handy verbindet sich nicht</summary><p>Prüfe, ob Tailscale auf beiden Geräten eingeschaltet ist, und ob GME auf dem PC den Code noch anzeigt. Im WLAN muss die Windows-Firewall Node.js in privaten Netzwerken erlauben.</p></details>
+  <details><summary>Ich höre nichts</summary><p>Der Browser erlaubt Ton erst nach einem Klick. Klicke auf „Spielen“ und prüfe, ob der Tab stummgeschaltet ist.</p></details>
+  <details><summary>Freunde können nicht beitreten</summary><p>Alle müssen im selben Netzwerk sein, und du musst <code>start-mehrspieler.bat</code> benutzen. Die Windows-Firewall muss Node.js in privaten Netzwerken erlauben.</p></details>
+</div></section>
+<section class="part tint" id="system"><div class="wrap">
+  <h2>Systemtest</h2>
+  <p>Der Test läuft nur in deinem Browser und schickt nichts weg.</p>
+  <button class="button" id="run">System prüfen</button>
+  <div id="check" class="scroll" aria-live="polite"></div>
+</div></section>
+<section class="part"><div class="wrap">
+  <h2>Kontakt</h2>
+  <p id="kontakt">Die Kontaktadresse wird noch eingetragen.</p>
+  <p>Schreib am besten dazu, was du gemacht hast, was passiert ist und was der Systemtest anzeigt.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><p>GME, 3D-Game-Engine mit Editor.</p></div></footer>
+<script src="kontakt.js"></script>
+<script src="support.js"></script>
+</body>
+</html>

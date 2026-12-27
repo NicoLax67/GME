@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GME herunterladen</title>
+<meta name="description" content="GME als ZIP-Datei herunterladen und starten.">
+<link rel="stylesheet" href="web.css">
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="logo" href="index.html">GME</a>
+  <nav aria-label="Seiten"><a href="index.html">Info</a><a href="download.html" aria-current="page">Download</a><a href="hilfe.html">Hilfe</a><a href="support.html">Support</a></nav>
+</div></header>
+<main>
+<div class="head"><div class="wrap"><h1>Download</h1><p>Engine, Editor und alle Beispielspiele in einer ZIP-Datei.</p>
+  <div class="actions"><a class="button" href="gme.zip" download>GME <span id="version"></span> herunterladen</a></div></div></div>
+<section class="part"><div class="wrap">
+  <h2>In drei Schritten starten</h2>
+  <ol class="steps">
+    <li>Installiere <a href="https://nodejs.org/de">Node.js</a>, falls es noch fehlt.</li>
+    <li>Entpacke die ZIP-Datei in einen eigenen Ordner.</li>
+    <li>Doppelklicke auf <code>GME.exe</code>. Das Fenster zeigt alle Spiele und den Editor. Warnt Windows vor einer unbekannten App: Die Datei ist nicht signiert. Ihr Quelltext liegt in <code>tools/app</code>.</li>
+  </ol>
+  <p>Auf Mac und Linux öffnest du im Ordner ein Terminal und gibst <code>node server.mjs</code> ein. Dort läuft GME im Browser unter <code>http://localhost:5178</code>.</p>
+</div></section>
+<section class="part tint"><div class="wrap">
+  <h2>Was du brauchst</h2>
+  <div class="scroll"><table>
+    <tr><th>System</th><td>Windows, Mac oder Linux. Getestet ist GME bisher nur unter Windows 11.</td></tr>
+    <tr><th>Node.js</th><td>Version 20 oder neuer, getestet mit Version 26</td></tr>
+    <tr><th>Fenster</th><td>Die App nutzt Edge, das zu Windows gehört, oder Chrome.</td></tr>
+    <tr><th>Grafik</th><td>Am besten eine eigene Grafikkarte. Für schwächere Rechner gibt es im Spielmenü niedrigere Grafikstufen.</td></tr>
+  </table></div>
+  <p style="margin-top:1.2rem">Ob dein Rechner passt, zeigt dir der <a href="support.html#system">Systemtest</a>.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><p>GME, 3D-Game-Engine mit Editor.</p></div></footer>
+<script>
+fetch('paket.json').then((r) => r.json()).then((p) => { document.getElementById('version').textContent = p.version + ' (' + (p.kb / 1024).toLocaleString('de', { maximumFractionDigits: 1 }) + ' MB)'; }).catch(() => {});
+</script>
+</body>
+</html>
