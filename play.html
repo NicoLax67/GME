@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GME</title>
+<link rel="icon" href="/app/gme.ico">
+<link rel="stylesheet" href="/app/style.css">
+</head>
+<body>
+<main id="game">
+  <canvas id="canvas" tabindex="0"></canvas>
+  <div id="menu">
+    <h1 id="title">Lädt …</h1>
+    <p id="info"></p>
+    <form id="multi" hidden>
+      <label>Dein Name <input id="player" maxlength="20" autocomplete="off"></label>
+      <label>Raum <input id="room" maxlength="40" autocomplete="off"></label>
+      <button id="join">Mit anderen spielen</button>
+    </form>
+    <button id="start" hidden>Spielen</button>
+    <button id="handy" hidden>Aufs Handy streamen</button>
+    <div id="handybox"></div>
+    <a id="heim" href="/app.html" hidden>Zum Startbildschirm</a>
+    <label id="grafik">Grafik <select id="quality"></select></label>
+  </div>
+</main>
+<script type="module" src="/app/play.js"></script>
+</body>
+</html>

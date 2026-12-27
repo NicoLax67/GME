@@ -1,0 +1,7 @@
+# Eigene Szenen, Modelle und Sounds bleiben auf diesem PC
+projekte/
+# Videos sind zu groß
+aufnahmen/
+.claude/
+node_modules/
+*.tmp

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GME Editor</title>
+<link rel="icon" href="/app/gme.ico">
+<link rel="stylesheet" href="/app/style.css">
+</head>
+<body>
+<div id="editor">
+  <header id="top">
+    <b><a id="heim" href="/app.html" title="Zum Startbildschirm">GME</a></b>
+    <input id="name" aria-label="Szenenname">
+    <button id="save" title="Strg+S">Speichern</button>
+    <select id="open" aria-label="Szene öffnen"></select>
+    <button id="undo" title="Strg+Z">Rückgängig</button>
+    <button id="redo" title="Strg+Y">Wiederholen</button>
+    <span class="gap"></span>
+    <button data-mode="move" title="W">Bewegen</button>
+    <button data-mode="rotate" title="E">Drehen</button>
+    <button data-mode="scale" title="R">Skalieren</button>
+    <button id="snap" title="Rasten: 0,5 m / 15°">Raster</button>
+    <button id="sculpt" title="Gelände mit der Maus formen">Gelände formen</button>
+    <button id="river" title="Punkte von der Quelle bis zur Mündung anklicken">Fluss zeichnen</button>
+    <span class="gap"></span>
+    <button id="play" title="F5">Spielen</button>
+    <button id="pause" disabled>Pause</button>
+    <button id="standalone" title="Speichert und öffnet das Spiel">Als Spiel öffnen</button>
+  </header>
+  <aside id="left">
+    <div class="head"><select id="add" aria-label="Objekt hinzufügen"></select></div>
+    <div class="head"><input id="filter" placeholder="Objekte suchen" aria-label="Objekte suchen"></div>
+    <div id="tree"></div>
+  </aside>
+  <main id="view">
+    <canvas id="canvas" tabindex="0"></canvas>
+    <canvas id="overlay"></canvas>
+    <div id="hud"></div>
+    <div id="stats"></div>
+  </main>
+  <aside id="right"></aside>
+  <footer id="bottom">
+    <nav class="tabs">
+      <button data-tab="console">Konsole</button>
+      <button data-tab="scripts">Skripte</button>
+      <button data-tab="help">Hilfe</button>
+    </nav>
+    <div class="pane" id="console"></div>
+    <div class="pane" id="scripts">
+      <div>
+        <select id="script-list" size="4" aria-label="Skripte"></select>
+        <button id="script-new">Neues Skript</button>
+        <button id="script-delete">Löschen</button>
+      </div>
+      <div><textarea id="code" spellcheck="false" aria-label="Skript-Quelltext"></textarea></div>
+    </div>
+    <div class="pane" id="help">
+      <p><kbd>Rechte Maustaste</kbd> halten: umsehen, dazu <kbd>WASD</kbd> <kbd>Q</kbd> <kbd>E</kbd> fliegen, <kbd>Umschalt</kbd> schneller</p>
+      <p><kbd>Mausrad</kbd> vor und zurück, <kbd>mittlere Taste</kbd> verschieben</p>
+      <p><kbd>Klick</kbd> wählt aus, <kbd>F</kbd> springt zur Auswahl</p>
+      <p><kbd>W</kbd> bewegen, <kbd>E</kbd> drehen, <kbd>R</kbd> skalieren</p>
+      <p><kbd>Strg+D</kbd> duplizieren, <kbd>Entf</kbd> löschen</p>
+      <p><kbd>Strg+Z</kbd> / <kbd>Strg+Y</kbd> rückgängig / wiederholen, <kbd>Strg+S</kbd> speichern</p>
+      <p><kbd>F5</kbd> spielen / stoppen. Beim Stoppen kehrt die Szene in den Zustand vor dem Start zurück.</p>
+      <p>GLB-Modelle und Sounds (MP3, OGG, WAV) einfach in die 3D-Ansicht ziehen.</p>
+      <p>Gelände formen: Ziehen hebt an, <kbd>Umschalt</kbd> senkt ab, <kbd>Strg</kbd> ebnet ein, <kbd>Mausrad</kbd> ändert die Pinselgröße</p>
+      <p>Fluss zeichnen: Punkte von oben nach unten anklicken, <kbd>Eingabe</kbd> fertig, <kbd>Esc</kbd> abbrechen. Breite, Tiefe, Tempo und Wasserfälle stehen rechts beim Gelände.</p>
+      <p>Physik: Körper sind Boxen, Kugeln oder Kapseln und richten sich nach der Größe des Objekts.</p>
+    </div>
+  </footer>
+</div>
+<script type="module" src="/app/editor.js"></script>
+</body>
+</html>
