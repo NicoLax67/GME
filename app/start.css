@@ -1,0 +1,21 @@
+/* Startbildschirm der App */
+body.launcher { height: auto; min-height: 100vh; overflow: auto; background: linear-gradient(#1b1240, #0d0a1c) fixed; color: #fff; }
+.launcher main { max-width: 1160px; margin: 0 auto; padding: 28px 32px 48px; }
+.launcher header { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; }
+.launcher h1 { margin: 0; font-size: 34px; letter-spacing: -.02em; }
+.launcher h2 { margin: 26px 0 0; font-size: 18px; }
+.launcher nav { margin-left: auto; display: flex; gap: 10px; align-items: center; }
+.launcher nav a, .launcher nav button { padding: 9px 16px; border: 1px solid #ffffff33; border-radius: 8px; background: none; color: #fff; text-decoration: none; font-size: 15px; }
+.launcher section { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 16px; padding: 0; border: 0; }
+.launcher main > a, .launcher section a { position: relative; display: block; overflow: hidden; border-radius: 14px; background: #2b2057; color: #ded6f7; text-decoration: none; }
+.launcher main > a { height: 340px; }
+.launcher section a { min-height: 92px; }
+.launcher #spiele a { height: 180px; background: linear-gradient(135deg, #15324f, #7a2f8f); }
+.launcher section a img, .launcher main > a img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .25s; }
+.launcher a:hover img { transform: scale(1.03); }
+.launcher a:focus-visible, .launcher button:focus-visible { outline: 3px solid #8fe0c8; outline-offset: 2px; }
+.launcher a span { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 18px 14px; background: linear-gradient(#0d0a1c00, #0d0a1ce0); font-size: 15px; }
+.launcher #werkzeuge a span, .launcher #eigene a span { background: none; padding: 18px; bottom: auto; top: 0; }
+.launcher a b { display: block; font-size: 20px; color: #fff; }
+.launcher .gross b { font-size: 34px; letter-spacing: -.02em; }
+@media (prefers-reduced-motion: reduce) { .launcher a img { transition: none; } }

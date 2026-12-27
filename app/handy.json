@@ -1,0 +1,1 @@
+{ "name": "GME auf dem Handy", "short_name": "GME", "lang": "de", "start_url": "/handy.html", "display": "fullscreen", "orientation": "landscape", "background_color": "#120d22", "theme_color": "#120d22", "icons": [{ "src": "/app/handy.png", "sizes": "512x512", "type": "image/png" }] }

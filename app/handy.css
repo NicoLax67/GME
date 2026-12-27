@@ -1,0 +1,34 @@
+/* Handy-Seite: Bild vom PC, darüber Anzeigen und Touch-Steuerung */
+html, body { height: 100%; margin: 0; overflow: hidden; overscroll-behavior: none; background: #0b0815; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+#game { position: fixed; inset: 0; }
+#bild { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #0b0815; }
+#flaeche { position: absolute; inset: 0; touch-action: none; }
+#knueppel { position: absolute; width: 116px; height: 116px; margin: -58px 0 0 -58px; border-radius: 50%; background: #1a123066; box-shadow: inset 0 0 0 2px #ffffff55; pointer-events: none; opacity: 0; transition: opacity .12s; }
+#knueppel.on { opacity: 1; }
+#knueppel i { position: absolute; left: 33px; top: 33px; width: 50px; height: 50px; border-radius: 50%; background: #8fe0c8cc; }
+#tasten { position: absolute; right: max(14px, env(safe-area-inset-right)); bottom: max(14px, env(safe-area-inset-bottom)); display: grid; grid-template-columns: repeat(3, 62px); gap: 10px; pointer-events: none; }
+#tasten button { pointer-events: auto; width: 62px; height: 62px; padding: 0; border: 0; border-radius: 50%; background: #1a1230a6; color: #fff; font: 600 12px/1.1 system-ui, sans-serif; box-shadow: inset 0 0 0 2px #ffffff55; touch-action: none; }
+#tasten button.on { background: #8fe0c8; color: #10231d; }
+#start { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 20px; background: linear-gradient(#271a4d, #120d22); color: #fff; text-align: center; font: 16px/1.4 system-ui, sans-serif; }
+#start[hidden] { display: none; }
+#start h1 { margin: 0; font-size: 40px; }
+#start p { margin: 0; max-width: 32em; }
+#start input { width: 200px; padding: 10px; font-size: 28px; letter-spacing: .2em; text-align: center; }
+#start button { min-width: 200px; min-height: 50px; font-size: 18px; }
+/* Anzeigen aus dem Spiel kleiner und mit tippbarer Hotbar */
+.hud-quick { bottom: max(8px, env(safe-area-inset-bottom)); gap: 5px; }
+.hud-quick div { width: 40px; height: 40px; padding: 6px; pointer-events: auto; }
+.hud-quick b { font-size: 11px; }
+.hud-bars { left: 14px; bottom: auto; top: 54px; width: 170px; }
+.hud-bars div { grid-template-columns: 46px 1fr 28px; gap: 6px; font-size: 11px; }
+.hud-bars b { font-size: 12px; }
+.bag { width: 100vw; height: 100vh; height: 100dvh; border-radius: 0; padding: 10px max(12px, env(safe-area-inset-left)); gap: 8px; z-index: 5; }
+.bag-list, .bag-tabs { touch-action: pan-y; }
+.bag-tip { margin: 0; font-size: 12px; }
+.hud-stats { left: max(14px, env(safe-area-inset-left)); top: 10px; gap: 14px; }
+.hud-stats span { font-size: 10px; }
+.hud-stats b { font-size: 14px; }
+.hud-quest { left: auto; right: max(14px, env(safe-area-inset-right)); top: 10px; transform: none; max-width: 38vw; padding: 6px 10px; font-size: 12px; }
+.hud-held { bottom: 66px; }
+@media (max-width: 950px) { .hud-quick { left: 45%; } .bag-body { grid-template-columns: 1fr 1fr; overflow: hidden; } .bag-list { overflow: auto; } }
+@media (orientation: portrait) { .hud-quest { top: 110px; left: 14px; right: auto; max-width: 70vw; } #tasten { bottom: 76px; } .hud-quick { left: 50%; } .hud-quick div { width: 34px; height: 34px; padding: 4px; } .bag-body { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; } }
