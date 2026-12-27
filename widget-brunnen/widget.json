@@ -1,0 +1,23 @@
+{"harness": "2.0", "platform": "android", 
+  "name": "Brunnen Pixelfilm",
+  "prompt": "Mache von dem Spiel eine befriedigende Aufnahme und mache sie dann als Widget, also für mein Handy.",
+  "look": {
+    "level": 4,
+    "style": "Pixelfilm",
+    "manner": true,
+    "idea": "Welcher Schritt des Brunnens gerade zu sehen ist",
+    "hero": "das Bild aus der Aufnahme",
+    "archetype": "picture",
+    "palette": "Indigo, Abendorange",
+    "type": "Default Bold"
+  },
+  "hosts": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": 120
+    }
+  ]
+}

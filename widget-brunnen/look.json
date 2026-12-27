@@ -1,0 +1,5 @@
+{"level": 4, "use": "personal", "core": "Bilder aus der Spielaufnahme als Pixelfilm, Schritt für Schritt weiter", "asked": "eine befriedigende Aufnahme vom Spiel als Widget", "theme": null, "manner": "Pixelfilm aus echten Bildern der Aufnahme, Kante an Kante", "play": false, "build": "pet", "ideas": [
+{"name": "Pixelfilm", "body": "level, der Brunnen der Aufnahme", "move": "tiles", "holds": "das Bild zeigt den Schritt des Baus", "ground": ["#2A2350", "#3A3168", "#FFB26B", "#15122B"], "rows": "keine", "fit": 5, "own": true, "calm": false},
+{"name": "Filmstreifen", "body": "next, Einzelbilder", "move": "lane", "holds": "Punkte zeigen das Bild", "ground": ["#2A2350", "#3A3168", "#FFB26B", "#15122B"], "rows": "keine", "fit": 3, "own": true, "calm": false},
+{"name": "Schalenstand", "body": "level, drei Schalen", "move": "level", "holds": "Schalen zeigen den Schritt", "ground": ["#1F4E66", "#2F6B85", "#7FE0D0", "#12303F"], "rows": "keine", "fit": 2, "calm": false},
+{"name": "Ruhige Zahl", "body": "count, Bildnummer", "move": "plate", "holds": "Zahl ist das Bild", "ground": ["#2A2350", "#3A3168", "#FFB26B", "#15122B"], "rows": "keine", "fit": 1, "calm": true}]}
